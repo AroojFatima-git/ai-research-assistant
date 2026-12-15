@@ -1,7 +1,7 @@
 # AI Research Assistant – Smart PDF Intelligence
 
 **Domain:** Generative AI / RAG
-**Status:** Code-complete. Multiple PDF upload, extraction, chunking,
+Multiple PDF upload, extraction, chunking,
 retrieval/semantic search, Q&A with page citations, summarization, document
 comparison, conversation history and markdown/txt research-report export all
 work. LLM-generated answers activate when an API key is configured; without
