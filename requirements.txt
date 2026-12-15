@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn
+PyMuPDF
+scikit-learn
+python-dotenv
+# Optional advanced RAG (embeddings + vector DB):
+# langchain
+# langchain-community
+# sentence-transformers
+# faiss-cpu
